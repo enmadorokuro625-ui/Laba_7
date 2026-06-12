@@ -1,0 +1,7 @@
+Студент: Яганов А. И. | Группа: ИВТб-1302
+Вариант: #55 — Чат-боты/Диалоги
+
+Поля: ts, bot_id, turns, lat, succ, fall
+Очистка: turns < 1 → 1; lat < 0 → 0; succ ∈ [0, 1]
+Группировка: по bot_id (средний lat, макс turns)
+Окно: k=35, moving avg lat, diff(succ)
